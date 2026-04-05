@@ -1,0 +1,484 @@
+/* ============================================================
+   APP STYLES - Dark theme dashboard styling
+   ============================================================ */
+
+.app {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background: linear-gradient(135deg, #0f0f1a 0%, #1a1a2e 50%, #16213e 100%);
+}
+
+/* ============================================================
+   TAB NAVIGATION
+   ============================================================ */
+
+.tab-nav {
+  display: flex;
+  gap: 4px;
+  padding: 12px 24px;
+  background: rgba(0, 0, 0, 0.2);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+.tab-btn {
+  padding: 8px 20px;
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 8px;
+  color: #888;
+  font-size: 13px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.tab-btn:hover {
+  background: rgba(255, 255, 255, 0.08);
+  color: #e0e0e0;
+}
+
+.tab-btn.active {
+  background: rgba(59, 130, 246, 0.15);
+  border-color: rgba(59, 130, 246, 0.3);
+  color: #3b82f6;
+}
+
+/* ============================================================
+   EVENTS PAGE
+   ============================================================ */
+
+.events-page {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 24px;
+}
+
+.ticker-selector {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 24px;
+}
+
+.ticker-btn {
+  padding: 8px 16px;
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 6px;
+  color: #888;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.ticker-btn:hover {
+  background: rgba(255, 255, 255, 0.08);
+  color: #e0e0e0;
+}
+
+.ticker-btn.active {
+  background: rgba(59, 130, 246, 0.15);
+  border-color: rgba(59, 130, 246, 0.3);
+  color: #3b82f6;
+}
+
+/* ============================================================
+   MAIN CONTENT AREA
+   ============================================================ */
+
+.main-content {
+  flex: 1;
+  padding: 24px;
+  max-width: 1400px;
+  margin: 0 auto;
+  width: 100%;
+}
+
+/* Loading state */
+.loading-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 400px;
+}
+
+.loading-text {
+  color: #888;
+  margin-top: 16px;
+  font-size: 16px;
+}
+
+/* ============================================================
+   FOOTER
+   ============================================================ */
+
+.app-footer {
+  padding: 16px 24px;
+  text-align: center;
+  color: #666;
+  font-size: 12px;
+  border-top: 1px solid rgba(255, 255, 255, 0.05);
+  background: rgba(0, 0, 0, 0.2);
+}
+
+.app-footer p {
+  margin: 0;
+}
+
+/* ============================================================
+   DASHBOARD - Grid layout for ticker cards
+   ============================================================ */
+
+.dashboard {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(380px, 1fr));
+  gap: 24px;
+}
+
+/* ============================================================
+   TICKER CARD - Individual stock card
+   ============================================================ */
+
+.ticker-card {
+  background: rgba(255, 255, 255, 0.03);
+  border-radius: 16px;
+  padding: 24px;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(10px);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.ticker-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+}
+
+/* Card header with ticker symbol */
+.card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 20px;
+  padding-bottom: 16px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+.ticker-symbol {
+  font-size: 28px;
+  font-weight: 700;
+  color: #fff;
+  letter-spacing: 1px;
+}
+
+.ticker-full-name {
+  font-size: 12px;
+  color: #888;
+  margin-top: 4px;
+}
+
+/* Signal badge (BUY/HOLD/WAIT) */
+.signal-badge {
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.signal-badge.buy {
+  background: rgba(34, 197, 94, 0.2);
+  color: #22c55e;
+  border: 1px solid rgba(34, 197, 94, 0.3);
+}
+
+.signal-badge.sell {
+  background: rgba(239, 68, 68, 0.2);
+  color: #ef4444;
+  border: 1px solid rgba(239, 68, 68, 0.3);
+}
+
+.signal-badge.bullish {
+  background: rgba(59, 130, 246, 0.2);
+  color: #3b82f6;
+  border: 1px solid rgba(59, 130, 246, 0.3);
+}
+
+.signal-badge.bearish {
+  background: rgba(251, 146, 60, 0.2);
+  color: #fb923c;
+  border: 1px solid rgba(251, 146, 60, 0.3);
+}
+
+/* ============================================================
+   PRICE SECTION
+   ============================================================ */
+
+.price-section {
+  margin-bottom: 20px;
+}
+
+.current-price {
+  font-size: 36px;
+  font-weight: 700;
+  color: #fff;
+}
+
+.price-change {
+  font-size: 14px;
+  margin-top: 4px;
+}
+
+.price-change.positive {
+  color: #22c55e;
+}
+
+.price-change.negative {
+  color: #ef4444;
+}
+
+/* ============================================================
+   MOVING AVERAGES DISPLAY
+   ============================================================ */
+
+.ma-section {
+  margin-bottom: 20px;
+}
+
+.ma-label {
+  font-size: 12px;
+  color: #888;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  margin-bottom: 4px;
+}
+
+.ma-values {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.ma-value-item {
+  flex: 1;
+  background: rgba(255, 255, 255, 0.03);
+  padding: 12px;
+  border-radius: 8px;
+}
+
+.ma-value-label {
+  font-size: 11px;
+  color: #666;
+  margin-bottom: 4px;
+}
+
+.ma-value-number {
+  font-size: 18px;
+  font-weight: 600;
+  color: #e0e0e0;
+}
+
+.ma-value-number.ma-bullish {
+  color: #22c55e;
+}
+
+.ma-value-number.ma-bearish {
+  color: #ef4444;
+}
+
+/* ============================================================
+   MA SPREAD BAR
+   ============================================================ */
+
+.ma-spread-bar {
+  margin-bottom: 20px;
+}
+
+.spread-bar-container {
+  height: 8px;
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 4px;
+  overflow: hidden;
+  position: relative;
+}
+
+.spread-bar-fill {
+  height: 100%;
+  border-radius: 4px;
+  transition: width 0.5s ease;
+  position: absolute;
+  left: 50%;
+}
+
+.spread-bar-fill.positive {
+  background: linear-gradient(90deg, #22c55e, #16a34a);
+  transform: translateX(0);
+}
+
+.spread-bar-fill.negative {
+  background: linear-gradient(90deg, #ef4444, #dc2626);
+  transform: translateX(-100%);
+}
+
+.spread-value-text {
+  font-size: 12px;
+  color: #888;
+  margin-top: 4px;
+  text-align: center;
+}
+
+/* ============================================================
+   LIMIT ORDERS TABLE
+   ============================================================ */
+
+.limit-orders-section {
+  margin-top: 20px;
+}
+
+.limit-orders-section h4 {
+  font-size: 13px;
+  color: #888;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  margin-bottom: 12px;
+}
+
+.limit-orders-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.limit-orders-table td {
+  padding: 10px 12px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.04);
+}
+
+.limit-orders-table tr:last-child td {
+  border-bottom: none;
+}
+
+.strategy-name {
+  font-size: 13px;
+  color: #aaa;
+}
+
+.strategy-price {
+  font-size: 15px;
+  font-weight: 600;
+  color: #e0e0e0;
+  text-align: right;
+}
+
+.strategy-name.recommended {
+  color: #22c55e;
+  font-weight: 600;
+}
+
+.strategy-price.recommended {
+  color: #22c55e;
+}
+
+/* ============================================================
+   ACTION RECOMMENDATION
+   ============================================================ */
+
+.action-recommendation {
+  margin-top: 20px;
+  padding: 14px;
+  background: rgba(255, 255, 255, 0.04);
+  border-radius: 8px;
+  border-left: 3px solid;
+}
+
+.action-recommendation.bullish {
+  border-left-color: #3b82f6;
+}
+
+.action-recommendation.buy {
+  border-left-color: #22c55e;
+}
+
+.action-recommendation.bearish {
+  border-left-color: #fb923c;
+}
+
+.action-recommendation.sell {
+  border-left-color: #ef4444;
+}
+
+.action-text {
+  font-size: 14px;
+  color: #d0d0d0;
+  margin: 0;
+}
+
+/* ============================================================
+   ERROR MESSAGE
+   ============================================================ */
+
+.error-container {
+  text-align: center;
+  padding: 40px;
+  background: rgba(239, 68, 68, 0.1);
+  border: 1px solid rgba(239, 68, 68, 0.2);
+  border-radius: 12px;
+  max-width: 600px;
+  margin: 40px auto;
+}
+
+.error-icon {
+  font-size: 48px;
+  margin-bottom: 16px;
+}
+
+.error-title {
+  font-size: 20px;
+  font-weight: 600;
+  color: #ef4444;
+  margin-bottom: 8px;
+}
+
+.error-description {
+  font-size: 14px;
+  color: #888;
+  margin-bottom: 20px;
+}
+
+.error-retry-btn {
+  padding: 10px 24px;
+  background: rgba(239, 68, 68, 0.2);
+  border: 1px solid rgba(239, 68, 68, 0.4);
+  color: #ef4444;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 14px;
+  transition: background 0.2s;
+}
+
+.error-retry-btn:hover {
+  background: rgba(239, 68, 68, 0.3);
+}
+
+/* ============================================================
+   RESPONSIVE
+   ============================================================ */
+
+@media (max-width: 768px) {
+  .dashboard {
+    grid-template-columns: 1fr;
+  }
+
+  .main-content {
+    padding: 16px;
+  }
+
+  .current-price {
+    font-size: 28px;
+  }
+
+  .ma-values {
+    flex-direction: column;
+  }
+}

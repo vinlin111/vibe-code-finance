@@ -1,0 +1,199 @@
+.portfolio-container {
+  background: #1a1a2e;
+  border-radius: 12px;
+  padding: 24px;
+  margin: 20px 0;
+  border: 1px solid #2a2a4a;
+}
+
+.portfolio-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.portfolio-title {
+  font-size: 22px;
+  font-weight: bold;
+  color: #fff;
+}
+
+.portfolio-summary {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px;
+  margin-bottom: 24px;
+}
+
+.summary-card {
+  background: #0f0f1a;
+  border-radius: 8px;
+  padding: 16px;
+  text-align: center;
+}
+
+.summary-label {
+  font-size: 12px;
+  color: #666;
+  text-transform: uppercase;
+  margin-bottom: 8px;
+}
+
+.summary-value {
+  font-size: 24px;
+  font-weight: bold;
+  color: #fff;
+}
+
+.summary-value.positive {
+  color: #51cf66;
+}
+
+.summary-value.negative {
+  color: #e74c3c;
+}
+
+.holdings-table {
+  width: 100%;
+  margin-top: 20px;
+}
+
+.holdings-table table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.holdings-table th {
+  text-align: left;
+  padding: 12px 16px;
+  background: #0f0f1a;
+  color: #a0a0b8;
+  font-size: 12px;
+  text-transform: uppercase;
+  border-bottom: 1px solid #2a2a4a;
+}
+
+.holdings-table td {
+  padding: 12px 16px;
+  border-bottom: 1px solid #1a1a2e;
+  color: #e0e0e0;
+}
+
+.holdings-table tr:hover {
+  background: #0f0f1a;
+}
+
+.ticker-badge {
+  background: #4dabf7;
+  color: #fff;
+  padding: 4px 10px;
+  border-radius: 4px;
+  font-weight: bold;
+  font-size: 14px;
+}
+
+.shares-input-section {
+  background: #0f0f1a;
+  border-radius: 8px;
+  padding: 20px;
+  margin-top: 20px;
+}
+
+.shares-input-section h3 {
+  color: #fff;
+  font-size: 16px;
+  margin-bottom: 16px;
+}
+
+.shares-form {
+  display: grid;
+  grid-template-columns: 120px 150px 150px auto;
+  gap: 12px;
+  align-items: end;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+}
+
+.form-group label {
+  font-size: 12px;
+  color: #666;
+  margin-bottom: 6px;
+  text-transform: uppercase;
+}
+
+.form-group input, .form-group select {
+  padding: 10px 12px;
+  border-radius: 6px;
+  border: 1px solid #2a2a4a;
+  background: #1a1a2e;
+  color: #fff;
+  font-size: 14px;
+}
+
+.btn-primary {
+  background: #4dabf7;
+  border: none;
+  border-radius: 6px;
+  padding: 10px 20px;
+  color: #fff;
+  font-weight: bold;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.btn-primary:hover {
+  background: #339af0;
+}
+
+.scenarios-section {
+  margin-top: 20px;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+}
+
+.scenario-card {
+  background: #0f0f1a;
+  border-radius: 8px;
+  padding: 16px;
+  text-align: center;
+  border: 1px solid #2a2a4a;
+}
+
+.scenario-card.bull {
+  border-color: #51cf66;
+}
+
+.scenario-card.bear {
+  border-color: #e74c3c;
+}
+
+.scenario-card h4 {
+  font-size: 14px;
+  margin-bottom: 8px;
+}
+
+.scenario-card .value {
+  font-size: 20px;
+  font-weight: bold;
+}
+
+.scenario-card.bull h4 { color: #51cf66; }
+.scenario-card.bear h4 { color: #e74c3c; }
+.scenario-card.base h4 { color: #4dabf7; }
+
+@media (max-width: 768px) {
+  .portfolio-summary {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .scenarios-section {
+    grid-template-columns: 1fr;
+  }
+  .shares-form {
+    grid-template-columns: 1fr;
+  }
+}

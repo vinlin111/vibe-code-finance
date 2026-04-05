@@ -1,0 +1,58 @@
+/* Time filters */
+.events-header { display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 24px; }
+.events-title { font-size: 24px; font-weight: 700; color: #fff; margin: 0 0 4px; }
+.events-subtitle { font-size: 13px; color: #888; margin: 0; }
+.events-actions { display: flex; gap: 10px; align-items: center; }
+.sync-news-btn { padding: 6px 12px; background: rgba(34,197,94,0.15); border: 1px solid rgba(34,197,94,0.3); border-radius: 6px; color: #22c55e; font-size: 12px; font-weight: 500; cursor: pointer; }
+.sync-news-btn:hover { background: rgba(34,197,94,0.25); }
+.time-filters { display: flex; gap: 6px; }
+.time-filter-btn { padding: 6px 14px; background: rgba(255,255,255,0.05); border: 1px solid rgba(255,255,255,0.1); border-radius: 6px; color: #888; font-size: 12px; font-weight: 500; cursor: pointer; transition: all 0.2s; }
+.time-filter-btn:hover { background: rgba(255,255,255,0.08); color: #e0e0e0; }
+.time-filter-btn.active { background: rgba(59,130,246,0.15); border-color: rgba(59,130,246,0.3); color: #3b82f6; }
+
+/* Loading/Error */
+.events-loading, .events-error { text-align: center; padding: 60px; color: #888; }
+
+/* Timeline */
+.events-timeline { margin-top: 32px; }
+.timeline-title { font-size: 18px; font-weight: 600; color: #fff; margin: 0 0 4px; }
+.timeline-description { font-size: 13px; color: #666; margin: 0 0 16px; }
+.events-list { display: flex; flex-direction: column; gap: 10px; }
+
+/* Impact card */
+.impact-card { background: rgba(255,255,255,0.03); border-radius: 10px; padding: 14px; border-left: 3px solid; }
+.impact-card.up { border-left-color: #22c55e; }
+.impact-card.down { border-left-color: #ef4444; }
+.impact-header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 8px; }
+.impact-date { font-size: 11px; color: #666; text-transform: uppercase; letter-spacing: 0.5px; }
+.impact-close { font-size: 13px; color: #aaa; margin-bottom: 8px; }
+.impact-badge { display: flex; gap: 8px; align-items: center; font-size: 14px; font-weight: 600; }
+.impact-badge.up { color: #22c55e; }
+.impact-badge.down { color: #ef4444; }
+
+/* Event tags */
+.impact-events { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 8px; }
+.event-tag { display: flex; align-items: center; gap: 4px; padding: 4px 10px; border-radius: 16px; font-size: 12px; cursor: pointer; transition: opacity 0.2s; }
+.event-tag.bullish { background: rgba(34,197,94,0.12); border: 1px solid rgba(34,197,94,0.25); color: #22c55e; }
+.event-tag.bearish { background: rgba(239,68,68,0.12); border: 1px solid rgba(239,68,68,0.25); color: #ef4444; }
+.event-tag:hover { opacity: 0.8; }
+.event-detail { margin-top: 10px; padding: 10px; background: rgba(255,255,255,0.04); border-radius: 6px; }
+.event-detail p { font-size: 13px; color: #aaa; margin: 4px 0; line-height: 1.4; }
+.no-events { font-size: 12px; color: #666; font-style: italic; }
+
+/* Legend */
+.events-legend { display: flex; gap: 16px; margin-top: 16px; padding-top: 12px; border-top: 1px solid rgba(255,255,255,0.06); justify-content: center; font-size: 12px; color: #888; }
+.legend-marker { font-size: 14px; font-weight: bold; }
+.legend-marker.bullish { color: #22c55e; }
+.legend-marker.bearish { color: #ef4444; }
+
+/* Tooltip */
+.chart-tooltip { background: rgba(20,20,35,0.95); border: 1px solid rgba(255,255,255,0.1); border-radius: 8px; padding: 10px; font-size: 12px; }
+.tooltip-date { color: #fff; font-weight: 600; margin: 0 0 6px; font-size: 11px; text-transform: uppercase; }
+.chart-tooltip p { margin: 2px 0; font-size: 11px; }
+.events-tooltip { max-width: 250px; }
+
+@media (max-width: 768px) {
+  .events-header { flex-direction: column; gap: 12px; }
+  .events-title { font-size: 20px; }
+}

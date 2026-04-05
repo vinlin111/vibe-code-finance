@@ -1,0 +1,32 @@
+/* ============================================================
+   DASHBOARD LAYOUT STYLES
+   ============================================================ */
+
+.dashboard {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(380px, 1fr));
+  gap: 24px;
+}
+
+/* ============================================================
+   CHARTS SECTION STYLES
+   ============================================================ */
+
+.charts-section {
+  margin-top: 32px;
+}
+
+.charts-section-title {
+  font-size: 22px;
+  font-weight: 600;
+  color: #fff;
+  margin: 0 0 8px 0;
+  padding-bottom: 12px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+@media (max-width: 768px) {
+  .dashboard {
+    grid-template-columns: 1fr;
+  }
+}

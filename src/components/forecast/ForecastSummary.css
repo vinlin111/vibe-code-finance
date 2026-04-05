@@ -1,0 +1,199 @@
+/* ============================================================
+   FORECAST PANEL STYLES
+   ============================================================ */
+
+.forecast-panel {
+  margin-bottom: 32px;
+}
+
+.forecast-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.forecast-title {
+  font-size: 20px;
+  font-weight: 600;
+  color: #fff;
+  margin: 0;
+}
+
+.forecast-loading {
+  text-align: center;
+  padding: 40px;
+  color: #888;
+}
+
+.forecast-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 20px;
+}
+
+.forecast-card {
+  background: rgba(255, 255, 255, 0.03);
+  border-radius: 12px;
+  padding: 20px;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-top: 3px solid;
+}
+
+.forecast-card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 16px;
+  padding-bottom: 12px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+.forecast-ticker {
+  font-size: 22px;
+  font-weight: 700;
+  color: #fff;
+}
+
+.forecast-name {
+  font-size: 11px;
+  color: #888;
+  display: block;
+  margin-top: 2px;
+}
+
+.forecast-action-badge {
+  padding: 5px 10px;
+  border-radius: 16px;
+  font-size: 11px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.forecast-price-row {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 16px;
+}
+
+.forecast-price, .forecast-ma, .forecast-position {
+  flex: 1;
+  text-align: center;
+}
+
+.price-label, .ma-label, .position-label {
+  font-size: 10px;
+  color: #666;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  display: block;
+}
+
+.price-value, .ma-value {
+  font-size: 16px;
+  font-weight: 600;
+  color: #e0e0e0;
+}
+
+.position-value {
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.position-value.positive {
+  color: #22c55e;
+}
+
+.position-value.negative {
+  color: #ef4444;
+}
+
+.forecast-limit-orders {
+  margin-bottom: 16px;
+  padding: 12px;
+  background: rgba(255, 255, 255, 0.02);
+  border-radius: 8px;
+}
+
+.order-label {
+  font-size: 11px;
+  color: #888;
+  text-transform: uppercase;
+  display: block;
+  margin-bottom: 8px;
+}
+
+.order-prices {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.order-item {
+  display: flex;
+  justify-content: space-between;
+  font-size: 13px;
+}
+
+.order-strategy {
+  color: #aaa;
+}
+
+.order-price {
+  color: #e0e0e0;
+  font-weight: 500;
+}
+
+.order-item.recommended .order-strategy,
+.order-item.recommended .order-price {
+  color: #22c55e;
+}
+
+.forecast-trend {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.trend-badge, .signal-badge {
+  padding: 4px 8px;
+  border-radius: 12px;
+  font-size: 11px;
+  font-weight: 600;
+}
+
+.trend-badge.bullish {
+  background: rgba(59, 130, 246, 0.15);
+  color: #3b82f6;
+}
+
+.trend-badge.bearish {
+  background: rgba(239, 68, 68, 0.15);
+  color: #ef4444;
+}
+
+.trend-badge.neutral {
+  background: rgba(255, 255, 255, 0.08);
+  color: #888;
+}
+
+.signal-badge.golden {
+  background: rgba(34, 197, 94, 0.15);
+  color: #22c55e;
+}
+
+.signal-badge.death {
+  background: rgba(239, 68, 68, 0.15);
+  color: #ef4444;
+}
+
+@media (max-width: 768px) {
+  .forecast-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .forecast-price-row {
+    flex-direction: column;
+    gap: 8px;
+  }
+}

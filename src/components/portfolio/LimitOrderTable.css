@@ -1,0 +1,61 @@
+/* ============================================================
+   LIMIT ORDERS SECTION STYLES
+   ============================================================ */
+
+.limit-orders-section {
+  margin-top: 20px;
+  padding-top: 16px;
+  border-top: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+.limit-orders-section h4 {
+  font-size: 13px;
+  color: #888;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  margin-bottom: 12px;
+  margin-top: 0;
+}
+
+.limit-orders-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.limit-orders-table td {
+  padding: 12px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.04);
+  vertical-align: middle;
+}
+
+.limit-orders-table tr:last-child td {
+  border-bottom: none;
+}
+
+.strategy-name {
+  font-size: 14px;
+  font-weight: 500;
+  color: #aaa;
+}
+
+.strategy-name.recommended {
+  color: #22c55e;
+  font-weight: 600;
+}
+
+.strategy-discount {
+  font-size: 11px;
+  color: #666;
+  margin-top: 2px;
+}
+
+.strategy-price {
+  font-size: 16px;
+  font-weight: 600;
+  color: #e0e0e0;
+  text-align: right;
+}
+
+.strategy-price.recommended {
+  color: #22c55e;
+}
